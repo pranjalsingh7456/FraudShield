@@ -1,0 +1,14 @@
+data:
+  raw_path: data/raw/PS_20174392719_1491204439457_log.csv
+  demo_path: data/sample/paysim_demo.csv
+  processed_dir: data/processed
+  reports_dir: reports/generated
+
+model:
+  artifact_path: models/fraud_pipeline.joblib
+  metadata_path: models/model_metadata.json
+  random_state: 42
+
+application:
+  backend_url: http://localhost:8000
+  model_version: 1.0.0

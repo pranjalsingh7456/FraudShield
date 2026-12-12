@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+mlruns/
+logs/
+*.log
+reports/generated/
+
+# Raw/processed datasets are intentionally kept out of Git.
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Generated model artifacts; replace with your real trained model deliberately.
+models/*.pkl
+models/*.pickle
